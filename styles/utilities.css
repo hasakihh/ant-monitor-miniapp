@@ -1,0 +1,12 @@
+.safe-bottom-pad {
+  padding-bottom: calc(var(--am-tab-height) + env(safe-area-inset-bottom));
+}
+
+.tap-target {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.muted-text {
+  color: var(--am-color-text-muted);
+}

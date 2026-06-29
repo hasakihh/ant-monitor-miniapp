@@ -1,0 +1,24 @@
+{
+  "name": "ant-monitor-mobile",
+  "version": "0.1.0",
+  "private": true,
+  "description": "小火蚁智能监测 uni-app mobile shell for WeChat Mini Program and App.",
+  "scripts": {
+    "check": "node ./scripts/check-foundation.mjs",
+    "dev:h5": "UNI_INPUT_DIR=. uni -p h5 --host 0.0.0.0",
+    "dev:mp-weixin": "UNI_INPUT_DIR=. uni -p mp-weixin",
+    "build:h5": "UNI_INPUT_DIR=. uni build -p h5",
+    "build:mp-weixin": "UNI_INPUT_DIR=. uni build -p mp-weixin",
+    "build:app": "UNI_INPUT_DIR=. uni build -p app"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-alpha-1000920260615733",
+    "@dcloudio/uni-components": "3.0.0-alpha-1000920260615733",
+    "@dcloudio/uni-h5": "3.0.0-alpha-1000920260615733",
+    "@dcloudio/uni-mp-weixin": "3.0.0-alpha-1000920260615733",
+    "@dcloudio/vite-plugin-uni": "3.0.0-alpha-1000920260615733",
+    "vite": "7.3.3",
+    "vue": "^3.5.35"
+  },
+  "devDependencies": {}
+}

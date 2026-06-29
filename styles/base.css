@@ -1,0 +1,63 @@
+page {
+  min-height: 100%;
+  background: var(--am-color-bg);
+  color: var(--am-color-text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+view,
+text,
+scroll-view,
+button,
+input,
+textarea {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+button {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  line-height: inherit;
+}
+
+button::after {
+  border: 0;
+}
+
+.tap-target {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.tap-target:active {
+  opacity: var(--am-press-opacity);
+}
+
+.field-card {
+  border: 1px solid var(--am-color-border);
+  border-radius: var(--am-radius-xl);
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: var(--am-shadow-card);
+}
+
+.section-label {
+  color: var(--am-color-text-muted);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.mono-number {
+  font-family: "SF Mono", "Roboto Mono", ui-monospace, Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}

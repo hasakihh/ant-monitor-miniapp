@@ -1,0 +1,40 @@
+:root,
+page {
+  --am-color-bg: #f7f8f4;
+  --am-color-bg-deep: #edf3ea;
+  --am-color-surface: #ffffff;
+  --am-color-surface-soft: #f1f5f9;
+  --am-color-surface-field: #f8faf7;
+  --am-color-text: #111827;
+  --am-color-text-subtle: rgba(17, 24, 39, 0.68);
+  --am-color-text-muted: rgba(17, 24, 39, 0.48);
+  --am-color-border: rgba(17, 24, 39, 0.08);
+  --am-color-divider: rgba(17, 24, 39, 0.06);
+  --am-color-primary: #0f766e;
+  --am-color-primary-soft: rgba(15, 118, 110, 0.1);
+  --am-color-primary-strong: #115e59;
+  --am-color-accent: #2563eb;
+  --am-color-accent-soft: rgba(37, 99, 235, 0.08);
+  --am-color-warning: #f97316;
+  --am-color-warning-soft: rgba(249, 115, 22, 0.1);
+  --am-color-success: #10b981;
+  --am-color-success-soft: rgba(16, 185, 129, 0.1);
+  --am-color-danger: #ef4444;
+  --am-color-danger-soft: rgba(239, 68, 68, 0.1);
+  --am-radius-sm: 12px;
+  --am-radius-md: 16px;
+  --am-radius-lg: 20px;
+  --am-radius-xl: 24px;
+  --am-radius-2xl: 28px;
+  --am-space-1: 4px;
+  --am-space-2: 8px;
+  --am-space-3: 12px;
+  --am-space-4: 16px;
+  --am-space-5: 24px;
+  --am-space-6: 32px;
+  --am-shadow-card: 0 10px 28px rgba(34, 79, 84, 0.06);
+  --am-shadow-raised: 0 18px 44px rgba(34, 79, 84, 0.12);
+  --am-shadow-button: 0 8px 18px rgba(15, 118, 110, 0.16);
+  --am-press-opacity: 0.72;
+  --am-tab-height: 76px;
+}
